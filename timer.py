@@ -6,7 +6,7 @@ import os
 # 設定（ここを変えると時間が変わる）
 # ==============================
 WORK_MINUTES = 60       # 作業時間（分）
-SHORT_BREAK = 10         # 短い休憩（分）
+SHORT_BREAK = 10        # 短い休憩（分）
 LONG_BREAK = 30         # 長い休憩（分）
 SESSIONS_UNTIL_LONG = 4 # 何セットで長い休憩にするか
 
